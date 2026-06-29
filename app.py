@@ -11,7 +11,7 @@ os.environ["GOOGLE_API_KEY"] = os.getenv("GOOGLE_API_KEY")
 # LLM
 llm = ChatGoogleGenerativeAI(
     model="gemini-2.5-flash-lite",
-    temperature=0.4
+    temperature=0.7
 )
 
 st.title("🧳 AI Travel Planner (Hotels + Maps)")
